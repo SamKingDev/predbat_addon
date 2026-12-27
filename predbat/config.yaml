@@ -1,7 +1,7 @@
 ---
-name: Predbat
+name: Predbat Mum
 version: 1.7.1
-slug: predbat
+slug: predbat_mum
 description: Home Battery Prediction and Control
 url: https://github.com/springfall2008/predbat_addon
 codenotary: tdlj@tdlj.net
@@ -10,7 +10,7 @@ ingress_port: 5052
 ingress_root: "/"
 panel_icon: mdi:bat
 ports:
-  8199/tcp: 8199
+  8199/tcp: null
 arch:
   - aarch64
   - amd64
