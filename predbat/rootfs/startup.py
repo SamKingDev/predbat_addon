@@ -62,6 +62,7 @@ if not os.path.exists(root + "/apps.yaml"):
         os.system("cp {}/apps/predbat/* {}".format(unzip_path, root))
         os.system("cp {}/apps/predbat/config/* {}".format(unzip_path, root))
         os.system("rm -rf {}".format(unzip_path))
+        os.system("sed -i 's/prefix: predbat$/prefix: predbat_mum/' {}/apps.yaml".format(root))
     else:
         print("Error: Unable to find a valid Predbat release")
         print("Sleep 5 minutes before restarting")
